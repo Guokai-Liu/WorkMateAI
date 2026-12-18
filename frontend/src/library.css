@@ -1,0 +1,135 @@
+.library {
+  height: 100dvh;
+  overflow: auto;
+  background: #f6f7fb;
+  overflow-wrap: anywhere;
+}
+.lib-top,
+.lib-row,
+.lib-revisions,
+.lib-top strong,
+.lib-job h3 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.lib-top {
+  background: white;
+  border-bottom: 1px solid var(--edge);
+  padding: 14px 4vw;
+}
+.lib-top strong,
+.lib-row h2 {
+  margin-right: auto;
+  color: var(--purple);
+}
+.lib-grid {
+  max-width: 1160px;
+  padding: 30px 20px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 240px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+.lib-list,
+.lib-body {
+  background: white;
+  border: 1px solid var(--edge);
+  border-radius: 16px;
+  padding: 22px;
+  min-width: 0;
+}
+.library h2 {
+  font-size: 19px;
+  margin: 0 0 12px;
+}
+.lib-list button {
+  width: 100%;
+  text-align: left;
+  justify-content: space-between;
+}
+.library button {
+  padding: 8px 12px;
+  font-size: 14px;
+}
+.library button[aria-pressed="true"] {
+  color: #4041be;
+  background: #eeeeff;
+}
+.library button:disabled {
+  cursor: default;
+}
+.lib-review,
+.lib-withdraw,
+.lib-job {
+  margin: 18px 0;
+  border: 1px solid var(--edge);
+  border-radius: 12px;
+  padding: 16px;
+}
+.library p {
+  margin: 9px 0 14px;
+}
+.library small,
+.lib-top span,
+.lib-body [role="status"] {
+  color: var(--muted);
+}
+.library label {
+  display: block;
+  margin: 14px 0;
+}
+.library input {
+  appearance: auto;
+  accent-color: var(--purple);
+  margin-right: 8px;
+}
+.lib-text {
+  max-height: 42vh;
+  overflow: auto;
+  white-space: pre-wrap;
+  background: #f7f8fc;
+  padding: 14px;
+  border-radius: 10px;
+  margin-top: 12px;
+}
+.lib-revisions button {
+  border: 1px solid var(--edge);
+}
+.library .lib-primary {
+  background: var(--purple);
+  color: white;
+}
+.lib-withdraw {
+  border-color: #f3c9c6;
+}
+.library .lib-danger {
+  background: #fff0ef;
+  color: #a03534;
+  margin-top: 15px;
+}
+@media (max-width: 750px) {
+  .lib-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+    padding: 12px;
+  }
+  .lib-list,
+  .lib-body {
+    padding: 14px;
+  }
+  .lib-top {
+    gap: 4px;
+  }
+  .lib-top strong {
+    width: 100%;
+  }
+  .lib-top span {
+    font-size: 13px;
+  }
+  .library button {
+    padding: 8px;
+  }
+}

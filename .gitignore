@@ -1,0 +1,76 @@
+# 本地身份与凭据，仅允许审查过的空值示例
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+credentials*.json
+service-account*.json
+secrets/
+.auth/
+playwright/.auth/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# 前端、测试和运行产物
+node_modules/
+.vite/
+*.tsbuildinfo
+coverage/
+playwright-report/
+test-results/
+blob-report/
+*.log
+logs/
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+chroma/
+uploads/
+/data/runtime/
+/evals/results/
+/evals/final/
+/private/
+/01_sources/
+/Codex_Resume_Handoff/
+*.zip
+*简历*
+*履历*
+*.docx
+*.pdf
+
+# 编辑器和操作系统
+.DS_Store
+.idea/
+.vscode/
+*.swp
+# 保留迁移、锁文件、虚构种子、开发标注与配置示例
+
+/.local/
+/docs/reports/assets/v0.1/
+
+# 虚构换机制度离线夹具（仅用于本机测试与演示）
+!/data/seeds/terminal_policy.pdf
+!/data/seeds/terminal_policy_48.pdf
+!/data/seeds/terminal_policy.docx
+!/data/seeds/terminal_policy_scanned.pdf

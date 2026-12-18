@@ -1,0 +1,41 @@
+{
+  "as_of": "2026-12-18",
+  "kind": "visible fictional policy-assistant smoke cases; not a sealed test set",
+  "cases": [
+    {
+      "id": "PA1",
+      "kind": "table",
+      "question": "电脑用满三年就自动批准吗",
+      "expect": "answer",
+      "target_chunks": [3]
+    },
+    {
+      "id": "PA2",
+      "kind": "paraphrase",
+      "question": "设备用满三年就能直接换新吗？",
+      "expect": "answer",
+      "target_chunks": [3]
+    },
+    {
+      "id": "PA3",
+      "kind": "month_end",
+      "question": "领用日对应月份没有这一天，换机满期日怎么算，还要审核吗？",
+      "expect": "answer",
+      "target_chunks": [3, 4]
+    },
+    {
+      "id": "PA4",
+      "kind": "no_evidence",
+      "question": "差旅制度适用范围是什么？",
+      "expect": "refuse",
+      "target_chunks": []
+    },
+    {
+      "id": "PA5",
+      "kind": "conflict",
+      "question": "电脑用满三年就自动批准吗",
+      "expect": "refuse",
+      "target_chunks": []
+    }
+  ]
+}
